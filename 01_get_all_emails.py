@@ -72,7 +72,18 @@ while True:
             break
 
         # Download message details
-        message = my_service.users().messages().get(userId="me", id=msg_id, format="full").execute()
+        try:
+          message = (
+            my_service.users()
+            .messages()
+            .get(userId="me", id=msg_id, format="full")
+            .execute()
+            )
+            
+        except HttpError as error:
+          print(f"Skipping message {msg_id} due to API error: {error}")
+          continue
+        
         payload = message.get("payload", {})
         headers = payload.get("headers", [])
         header_map = {h["name"]: h["value"] for h in headers}
