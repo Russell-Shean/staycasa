@@ -1,0 +1,395 @@
+
+12-01
+(513)
+Check out: MINHEE 12:00 Clean anytime of day
+Check in: 2026-12-03 JEN(2) 16:00
+Drop Keycard : (513) JEN 515
+(Casa 2-3)
+Check out: KELLY 12:00 Clean anytime of day
+Check in: 2026-12-04 CHING(1) 16:00
+Drop Keycard : (Casa 2-3) CHING 515
+(Tina1)
+Check out: FRANK 12:00 Clean anytime of day
+Check in: 2026-12-05 NORMITA(6) 16:00
+
+
+(1615)
+Check in: ZACH(2)  16:00
+(716)
+Check in: ERIC(2)  16:00
+
+
+12-02
+(814)
+Check out: HO CHING 12:00 Clean anytime of day
+Check in: 2026-12-11 SHINGY(3) 16:00
+(Renai Casa 2F-2)
+Check out: LILYTUNG 12:00 Clean anytime of day
+Check in: 2026-12-28 KEVIN(2) 16:00
+(NA)
+Check out: Wen 11:00 Clean anytime of day
+
+
+12-03
+(HIGHLINE 101 RESIDENCE)
+Check out: JENNY 11:00 Clean anytime of day
+Check in: 2026-12-04 ELISE(2) 16:00
+Drop Keycard : (HIGHLINE 101 RESIDENCE) ELISE 515
+
+
+(NA)
+Check in: JUNGHYUN(2)  16:00
+(513)
+Check in: JEN(2)  16:00
+
+
+12-04
+
+
+(HIGHLINE 101 RESIDENCE)
+Check in: ELISE(2)  16:00
+(Casa 2-3)
+Check in: CHING(2)  16:00
+
+
+DAY BEFORE KEY DROPS:
+Drop Keycard : (Tina1) NORMITA 515
+
+12-05
+(1615)
+Check out: ZACH 12:00 Clean anytime of day
+Check in: 2026-12-06 KATHLEEN(2) 16:00
+Drop Keycard : (1615) KATHLEEN 515
+(515)
+Check out: Arin 12:00 Clean immediately
+Check in: 2026-12-05 SINA(2) 16:00
+Drop Keycard : (515) SINA 515
+
+
+(1713)
+Check in: ADAM(1)  16:00
+(Tina1)
+Check in: NORMITA(1)  16:00
+(1600)
+Check in: MSKOH(1)  16:00
+
+
+12-06
+(NA)
+Check out: JUNGHYUN 11:00 Clean anytime of day
+(513)
+Check out: JEN 12:00 Clean anytime of day
+Check in: 2026-12-08 TASHA(2) 16:00
+Drop Keycard : (513) TASHA 515
+(301)
+Check out: Anke 12:00 Clean anytime of day
+Check in: 2026-12-11 HOWARD(1) 16:00
+
+
+12-07
+(Casa 2-3)
+Check out: CHING 12:00 Clean anytime of day
+Check in: 2026-12-09 SUMMER(1) 16:00
+Drop Keycard : (Casa 2-3) SUMMER 515
+
+
+12-08
+(515)
+Check out: SINA 12:00 Clean immediately
+Check in: 2026-12-08 BENJAMIN JOHANNES(1) 16:00
+Drop Keycard : (515) BENJAMIN JOHANNES 515
+(716)
+Check out: ERIC 12:00 Clean anytime of day
+Check in: 2026-12-18 AN(3) 16:00
+(Tina1)
+Check out: NORMITA 12:00 Clean immediately
+Check in: 2026-12-08 JIRO(1) 16:00
+Drop Keycard : (Tina1) JIRO 515
+
+
+(513)
+Check in: TASHA(2)  16:00
+
+
+12-09
+
+
+(Casa 2-3)
+Check in: SUMMER(1)  16:00
+
+
+12-10
+
+
+DAY BEFORE KEY DROPS:
+Drop Keycard : (301) HOWARD 515
+
+12-11
+(1600)
+Check out: MSKOH 12:00 Clean anytime of day
+Check in: 2026-12-12 NATHANIEL(1) 16:00
+Drop Keycard : (1600) NATHANIEL 515
+
+
+(814)
+Check in: SHINGY(3)  16:00
+(301)
+Check in: HOWARD(3)  16:00
+
+
+12-12
+(Tina1)
+Check out: JIRO 12:00 Clean immediately
+Check in: 2026-12-12 MA CRIS VANESSA(4) 16:00
+Drop Keycard : (Tina1) MA CRIS VANESSA 515
+(1713)
+Check out: ADAM 12:00 Clean immediately
+Check in: 2026-12-12 CRAIG(1) 16:00
+Drop Keycard : (1713) CRAIG 515
+(1615)
+Check out: KATHLEEN 12:00 Clean anytime of day
+Check in: 2026-12-13 CHIE(1) 16:00
+Drop Keycard : (1615) CHIE 515
+
+
+(1600)
+Check in: NATHANIEL(1)  16:00
+
+
+12-13
+(814)
+Check out: SHINGY 12:00 Clean anytime of day
+Check in: 2026-12-15 시용(3) 16:00
+Drop Keycard : (814) 시용 515
+(515)
+Check out: BENJAMIN JOHANNES 12:00 Clean anytime of day
+Check in: 2026-12-15 HELEN(1) 16:00
+Drop Keycard : (515) HELEN 515
+
+
+(1615)
+Check in: CHIE(1)  16:00
+
+
+12-14
+(513)
+Check out: TASHA 12:00 Clean anytime of day
+Check in: 2026-12-17 BRIAN(2) 16:00
+Drop Keycard : (513) BRIAN 515
+
+
+12-15
+(Tina1)
+Check out: MA CRIS VANESSA 12:00 Clean anytime of day
+Check in: 2026-12-18 ERWINA(4) 16:00
+Drop Keycard : (Tina1) ERWINA 515
+(301)
+Check out: HOWARD 12:00 Clean anytime of day
+Check in: 2026-12-17 FELIX(2) 16:00
+Drop Keycard : (301) FELIX 515
+
+
+(814)
+Check in: 시용(3)  16:00
+(515)
+Check in: HELEN(3)  16:00
+
+
+12-16
+
+
+12-17
+(1713)
+Check out: CRAIG 12:00 Clean immediately
+Check in: 2026-12-17 SO KING(2) 16:00
+Drop Keycard : (1713) SO KING 515
+(HIGHLINE 101 RESIDENCE)
+Check out: ELISE 11:00 Clean immediately
+Check in: 2026-12-17 RAFAEL(3) 16:00
+Drop Keycard : (HIGHLINE 101 RESIDENCE) RAFAEL 515
+(Casa 2-3)
+Check out: SUMMER 12:00 Clean anytime of day
+Check in: 2027-02-08 HARMONY(2) 16:00
+
+
+(301)
+Check in: FELIX(2)  16:00
+(513)
+Check in: BRIAN(2)  16:00
+
+
+12-18
+(1615)
+Check out: CHIE 12:00 Clean anytime of day
+Check in: 2026-12-22 TONI ROSE(3) 16:00
+
+
+(716)
+Check in: AN(3)  16:00
+(Tina1)
+Check in: ERWINA(3)  16:00
+
+
+12-19
+
+
+(NA)
+Check in: 宜徵(3)  16:00
+
+
+12-20
+(1713)
+Check out: SO KING 12:00 Clean anytime of day
+Check in: 2026-12-21 TIFFANY(3) 16:00
+Drop Keycard : (1713) TIFFANY 515
+(515)
+Check out: HELEN 12:00 Clean anytime of day
+Check in: 2027-01-01 TAMIA(1) 16:00
+(HIGHLINE 101 RESIDENCE)
+Check out: RAFAEL 11:00 Clean anytime of day
+Check in: 2026-12-23 NHI(2) 16:00
+Drop Keycard : (HIGHLINE 101 RESIDENCE) NHI 515
+
+
+12-21
+(1600)
+Check out: NATHANIEL 12:00 Clean anytime of day
+Check in: 2026-12-23 EMILY(3) 16:00
+Drop Keycard : (1600) EMILY 515
+(NA)
+Check out: 宜徵 11:00 Clean anytime of day
+
+
+DAY BEFORE KEY DROPS:
+Drop Keycard : (1615) TONI ROSE 515
+
+12-22
+(716)
+Check out: AN 12:00 Clean anytime of day
+Check in: 2026-12-24 BOB(3) 16:00
+Drop Keycard : (716) BOB 515
+(814)
+Check out: 시용 12:00 Clean anytime of day
+Check in: 2026-12-25 SIU WEN(3) 16:00
+Drop Keycard : (814) SIU WEN 515
+(Tina1)
+Check out: ERWINA 12:00 Clean anytime of day
+Check in: 2026-12-24 BRIAN(3) 16:00
+Drop Keycard : (Tina1) BRIAN 515
+
+
+(1615)
+Check in: TONI ROSE(3)  16:00
+
+
+12-23
+(301)
+Check out: FELIX 12:00 Clean anytime of day
+Check in: 2026-12-24 HENDRIK(3) 16:00
+Drop Keycard : (301) HENDRIK 515
+
+
+(HIGHLINE 101 RESIDENCE)
+Check in: NHI(2)  16:00
+(1600)
+Check in: EMILY(2)  16:00
+
+
+12-24
+
+
+(301)
+Check in: HENDRIK(3)  16:00
+(716)
+Check in: BOB(3)  16:00
+(Tina1)
+Check in: BRIAN(3)  16:00
+
+
+12-25
+
+
+(814)
+Check in: SIU WEN(3)  16:00
+(NA)
+Check in: CONNIE(3)  16:00
+(513)
+Check in: VIOLA(3)  16:00
+
+
+12-26
+(1713)
+Check out: TIFFANY 12:00 Clean immediately
+Check in: 2026-12-26 NICOLE(1) 16:00
+Drop Keycard : (1713) NICOLE 515
+(513)
+Check out: BRIAN 12:00 Clean anytime of day
+Check in: 2026-12-27 MIYUKI(2) 16:00
+Drop Keycard : (513) MIYUKI 515
+
+
+12-27
+(HIGHLINE 101 RESIDENCE)
+Check out: NHI 11:00 Clean anytime of day
+Check in: 2026-12-29 순하(2) 16:00
+Drop Keycard : (HIGHLINE 101 RESIDENCE) 순하 515
+(1615)
+Check out: TONI ROSE 12:00 Clean anytime of day
+(1600)
+Check out: EMILY 12:00 Clean anytime of day
+Check in: 2026-12-28 ALICE(4) 16:00
+Drop Keycard : (1600) ALICE 515
+(NA)
+Check out: CONNIE 11:00 Clean anytime of day
+
+
+12-28
+(Tina1)
+Check out: BRIAN 12:00 Clean anytime of day
+Check in: 2026-12-29 HEE HWEE(3) 16:00
+Drop Keycard : (Tina1) HEE HWEE 515
+
+
+(1600)
+Check in: ALICE(4)  16:00
+(Renai Casa 2F-2)
+Check in: KEVIN(4)  16:00
+
+
+12-29
+(716)
+Check out: BOB 12:00 Clean immediately
+Check in: 2026-12-29 YI CHENG(2) 16:00
+Drop Keycard : (716) YI CHENG 515
+
+
+(HIGHLINE 101 RESIDENCE)
+Check in: 순하(2)  16:00
+(Tina1)
+Check in: HEE HWEE(2)  16:00
+
+
+12-30
+(814)
+Check out: SIU WEN 12:00 Clean anytime of day
+Check in: 2026-12-31 菱田(3) 16:00
+Drop Keycard : (814) 菱田 515
+(301)
+Check out: HENDRIK 12:00 Clean immediately
+Check in: 2026-12-30 ROSEMARY(2) 16:00
+Drop Keycard : (301) ROSEMARY 515
+(1713)
+Check out: NICOLE 12:00 Clean anytime of day
+Check in: 2026-12-31 YU HUAN(4) 16:00
+Drop Keycard : (1713) YU HUAN 515
+
+
+12-31
+
+
+(814)
+Check in: 菱田(3)  16:00
+(1713)
+Check in: YU HUAN(3)  16:00
+
+

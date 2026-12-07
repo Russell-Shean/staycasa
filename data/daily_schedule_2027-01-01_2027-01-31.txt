@@ -1,0 +1,182 @@
+
+01-01
+(NA)
+Check out: YI YU 11:00 Clean anytime of day
+(513)
+Check out: MIYUKI 12:00 Clean immediately
+Check in: 2027-01-01 STEPHENIE(2) 16:00
+Drop Keycard : (513) STEPHENIE 515
+(1600)
+Check out: ALICE 12:00 Clean immediately
+Check in: 2027-01-01 SU(2) 16:00
+Drop Keycard : (1600) SU 515
+(513)
+Check out: VIOLA 12:00 Clean immediately
+Check in: 2027-01-01 STEPHENIE(2) 16:00
+Drop Keycard : (513) STEPHENIE 515
+
+
+01-02
+(716)
+Check out: YI CHENG 12:00 Clean anytime of day
+Check in: 2027-01-04 YI-FAN(2) 16:00
+Drop Keycard : (716) YI-FAN 515
+(Tina1)
+Check out: HEE HWEE 12:00 Clean anytime of day
+Check in: 2027-02-04 KAY(4) 16:00
+(1713)
+Check out: YU HUAN 12:00 Clean anytime of day
+
+
+01-03
+(HIGHLINE 101 RESIDENCE)
+Check out: 순하 11:00 Clean anytime of day
+Check in: 2027-03-03 JAY(2) 16:00
+(814)
+Check out: 菱田 12:00 Clean anytime of day
+(301)
+Check out: ROSEMARY 12:00 Clean anytime of day
+Check in: 2027-01-15 JACKSON(2) 16:00
+(Renai Casa 2F-2)
+Check out: KEVIN 12:00 Clean anytime of day
+Check in: 2027-01-22 MICHAEL(2) 16:00
+
+
+01-04
+
+
+(716)
+Check in: YI-FAN(2)  16:00
+
+
+01-05
+(515)
+Check out: TAMIA 12:00 Clean anytime of day
+(513)
+Check out: STEPHENIE 12:00 Clean immediately
+Check in: 2027-01-05 STEPHANIE(2) 16:00
+Drop Keycard : (513) STEPHANIE 515
+
+
+01-06
+(NA)
+Check out: JAVEED 11:00 Clean anytime of day
+
+
+01-07
+(716)
+Check out: YI-FAN 12:00 Clean anytime of day
+
+
+01-08
+(1600)
+Check out: SU 12:00 Clean anytime of day
+Check in: 2027-01-20 ELAINE(2) 16:00
+
+
+01-09
+
+
+01-10
+(513)
+Check out: STEPHANIE 12:00 Clean anytime of day
+
+
+01-11
+
+
+01-12
+
+
+01-13
+
+
+01-14
+
+
+01-15
+
+
+(301)
+Check in: JACKSON(2)  16:00
+
+
+01-16
+
+
+01-17
+
+
+01-18
+
+
+01-19
+(301)
+Check out: JACKSON 12:00 Clean anytime of day
+Check in: 2027-01-23 MATT(2) 16:00
+
+
+DAY BEFORE KEY DROPS:
+Drop Keycard : (1600) ELAINE 515
+
+01-20
+
+
+(1600)
+Check in: ELAINE(2)  16:00
+
+
+01-21
+
+
+DAY BEFORE KEY DROPS:
+Drop Keycard : (Renai Casa 2F-2) MICHAEL 515
+
+01-22
+
+
+(Renai Casa 2F-2)
+Check in: MICHAEL(2)  16:00
+
+
+DAY BEFORE KEY DROPS:
+Drop Keycard : (301) MATT 515
+
+01-23
+
+
+(301)
+Check in: MATT(2)  16:00
+
+
+01-24
+
+
+01-25
+(1600)
+Check out: ELAINE 12:00 Clean anytime of day
+Check in: 2027-02-11 ANITA(2) 16:00
+
+
+01-26
+
+
+01-27
+
+
+01-28
+
+
+01-29
+
+
+(NA)
+Check in: ESTHER(3)  16:00
+
+
+01-30
+
+
+01-31
+
+
