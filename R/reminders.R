@@ -10,7 +10,7 @@ reminder_extractor <- function(airbnb_emails) {
            guest_first_name = str_extract(subject, "(?<=提醒：).*(?=快要)"))  |>
     
     # extract two blocks of information   
-    mutate(info_block1 = str_extract(body_cleaned, "入住 退房.*(即將入住租客的更多詳情|客人的更多詳情)")) |>
+    mutate(info_block1 = str_extract(body_cleaned, "入住 退房.*(即將入住租客的更多詳情|客人的更多詳情|確認碼)")) |>
     mutate(info_block1 = str_replace_all(info_block1, "~~newline~~", "")) |>
     
     # Remove extra stuff in the middle of info block 1
@@ -70,7 +70,7 @@ reminder_extractor <- function(airbnb_emails) {
     
     # Guest info  
     mutate(
-      guests_block = str_replace_all(str_extract(info_block1, "人數.*(即將入住|客人的更多詳情)")," ", ""),
+      guests_block = str_replace_all(str_extract(info_block1, "人數.*(即將入住|客人的更多詳情|確認碼)")," ", ""),
       number_of_adults = as.numeric(str_extract(guests_block, "\\d+(?=名成人)")),
       number_of_children = as.numeric(str_extract(guests_block, "\\d+(?=名兒童)"))) |>
     
